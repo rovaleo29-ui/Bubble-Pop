@@ -1,22 +1,24 @@
-# Bubble Pop: Антистресс
+**English** · [Русский](https://github.com/rovaleo29-ui/Bubble-Pop/blob/master/README.ru.md)
 
-Нативная игра для Android: лопай пузырьки, собирай очки и побивай свой рекорд. Работает без интернета.
+# Bubble Pop
 
-[Скачать в RuStore](https://www.rustore.ru/catalog/app/ru.bubblepop.antistress)
+A native Android game where you pop bubbles, build up your score, and try to beat your best. Works offline.
 
-## Как устроена игра
+[Get it on RuStore](https://www.rustore.ru/catalog/app/ru.bubblepop.antistress)
 
-- [`BubbleView`](app/src/main/java/com/example/bubblepop/BubbleView.kt) рисует пузырьки через Android Canvas, обрабатывает касания и анимирует частицы.
-- [`MainActivity`](app/src/main/java/com/example/bubblepop/MainActivity.kt) обновляет счёт, сохраняет рекорд локально и отвечает за звук и вибрацию.
+## How it works
 
-**Стек:** Kotlin, Android SDK, AndroidX, Gradle. Для запуска нужен Android 7.0 или новее (API 24+).
+- [`BubbleView`](app/src/main/java/com/example/bubblepop/BubbleView.kt) draws bubbles with Android Canvas, handles touch input, and animates the particles.
+- [`MainActivity`](app/src/main/java/com/example/bubblepop/MainActivity.kt) updates the score, saves the high score on the device, and handles sound and haptic feedback.
 
-## Локальная сборка
+**Stack:** Kotlin, Android SDK, AndroidX, and Gradle. Requires Android 7.0 or later (API 24+).
 
-Открой проект в Android Studio, установи Android SDK 36 и запусти конфигурацию `app` на устройстве или эмуляторе. Для сборки отладки из терминала:
+## Build locally
+
+Open the project in Android Studio, install Android SDK 36, and run the `app` configuration on a device or emulator. To build a debug APK from the terminal:
 
 ```sh
 ./gradlew assembleDebug
 ```
 
-В Windows: `gradlew.bat assembleDebug`.
+On Windows, run `gradlew.bat assembleDebug`.
